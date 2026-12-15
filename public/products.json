@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Layton Royal",
+    "category": "Восточные",
+    "price": 24500,
+    "badge": "Хит",
+    "description": "Благородный пряно-восточный аромат с нотами яблока, лаванды, ванили и кардамона.",
+    "rating": 4.9,
+    "inStock": true,
+    "volume": "125 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 2,
+    "title": "Oud Symphony",
+    "category": "Древесные",
+    "price": 32000,
+    "badge": "",
+    "description": "Глубокая древесная композиция на основе выдержанного уда, сандала и тёплой амбры.",
+    "rating": 4.8,
+    "inStock": true,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 3,
+    "title": "Velvet Cherry",
+    "category": "Гурманские",
+    "price": 28900,
+    "badge": "",
+    "description": "Насыщенный гурманский парфюм с аккордами спелой вишни, горького миндаля и бобов тонка.",
+    "rating": 4.7,
+    "inStock": true,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 4,
+    "title": "Santal Wood",
+    "category": "Древесные",
+    "price": 18700,
+    "badge": "Sale",
+    "description": "Мягкий сливочный сандал в сочетании с кедром, фиалкой и пряным кардамоном.",
+    "rating": 4.6,
+    "inStock": true,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 5,
+    "title": "Baccarat Rose",
+    "category": "Цветочные",
+    "price": 41000,
+    "badge": "Новинка",
+    "description": "Изысканный цветочный шлейф с шафраном, жасмином, дамасской розой и серой амброй.",
+    "rating": 5.0,
+    "inStock": true,
+    "volume": "70 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 6,
+    "title": "Mineral Amber",
+    "category": "Свежие",
+    "price": 21000,
+    "badge": "",
+    "description": "Минерально-свежий аромат с морской солью, шалфеем и лёгким цитрусовым стартом.",
+    "rating": 4.5,
+    "inStock": false,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 7,
+    "title": "Vanilla Blend",
+    "category": "Гурманские",
+    "price": 19500,
+    "badge": "",
+    "description": "Уютная мадагаскарская ваниль с нотами карамели, корицы и белого мускуса.",
+    "rating": 4.8,
+    "inStock": true,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  },
+  {
+    "id": 8,
+    "title": "Vetiver Forest",
+    "category": "Свежие",
+    "price": 22300,
+    "badge": "",
+    "description": "Хвойно-травянистый ветивер с зелёным бергамотом, кипарисом и влажным мхом.",
+    "rating": 4.7,
+    "inStock": true,
+    "volume": "100 мл",
+    "image": "/images/layton-hero.webp"
+  }
+]
